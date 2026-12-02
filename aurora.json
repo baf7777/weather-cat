@@ -1,8 +1,8 @@
 {
   "kp": 0,
   "level": "Quiet",
-  "time": "2026-12-01T01:26:00",
-  "updatedAt": "2026-12-01T01:29:30.156Z",
+  "time": "2026-12-02T01:39:00",
+  "updatedAt": "2026-12-02T01:42:50.143Z",
   "location": {
     "name": "Yar-Sale",
     "lat": 66.860618,
@@ -12,8 +12,8 @@
     "probability": 0,
     "source": "NOAA Ovation",
     "status": "ok",
-    "observationTime": "2026-12-01T01:23:00Z",
-    "forecastTime": "2026-12-01T02:42:00Z",
+    "observationTime": "2026-12-02T01:37:00Z",
+    "forecastTime": "2026-12-02T02:57:00Z",
     "nearestPoint": {
       "lat": 67,
       "lon": 71,
