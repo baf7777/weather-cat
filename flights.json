@@ -4,8 +4,8 @@
     "from": "Салехард",
     "to": "Москва / Шереметьево",
     "scheduledTime": "09:15",
-    "estimatedTime": "09:15",
-    "status": "По расписанию",
+    "estimatedTime": "09:18",
+    "status": "Вылетел",
     "type": "departure"
   },
   {
@@ -13,8 +13,8 @@
     "from": "Салехард",
     "to": "Новосибирск",
     "scheduledTime": "10:00",
-    "estimatedTime": "10:00",
-    "status": "По расписанию",
+    "estimatedTime": "10:16",
+    "status": "Вылетел",
     "type": "departure"
   },
   {
@@ -22,8 +22,8 @@
     "from": "Салехард",
     "to": "Мужи",
     "scheduledTime": "10:20",
-    "estimatedTime": "10:20",
-    "status": "По расписанию",
+    "estimatedTime": "11:04",
+    "status": "Вылетел",
     "type": "departure"
   },
   {
@@ -31,8 +31,8 @@
     "from": "Салехард",
     "to": "Горки",
     "scheduledTime": "10:20",
-    "estimatedTime": "10:20",
-    "status": "По расписанию",
+    "estimatedTime": "11:04",
+    "status": "Вылетел",
     "type": "departure"
   },
   {
@@ -40,8 +40,8 @@
     "from": "Салехард",
     "to": "Азовы",
     "scheduledTime": "10:20",
-    "estimatedTime": "10:20",
-    "status": "По расписанию",
+    "estimatedTime": "11:04",
+    "status": "Вылетел",
     "type": "departure"
   },
   {
@@ -49,8 +49,8 @@
     "from": "Салехард",
     "to": "Восяхово",
     "scheduledTime": "10:30",
-    "estimatedTime": "10:30",
-    "status": "По расписанию",
+    "estimatedTime": "11:17",
+    "status": "Вылетел",
     "type": "departure"
   },
   {
@@ -58,8 +58,8 @@
     "from": "Салехард",
     "to": "Мужи",
     "scheduledTime": "10:30",
-    "estimatedTime": "10:30",
-    "status": "По расписанию",
+    "estimatedTime": "11:17",
+    "status": "Вылетел",
     "type": "departure"
   },
   {
@@ -67,8 +67,8 @@
     "from": "Салехард",
     "to": "Шурышкары",
     "scheduledTime": "10:30",
-    "estimatedTime": "10:30",
-    "status": "По расписанию",
+    "estimatedTime": "11:17",
+    "status": "Вылетел",
     "type": "departure"
   },
   {
@@ -76,8 +76,26 @@
     "from": "Салехард",
     "to": "Тюмень",
     "scheduledTime": "10:40",
-    "estimatedTime": "10:40",
-    "status": "По расписанию",
+    "estimatedTime": "10:50",
+    "status": "Вылетел",
+    "type": "departure"
+  },
+  {
+    "number": "TYA 4701",
+    "from": "Салехард",
+    "to": "Бованенково(поселок)",
+    "scheduledTime": "11:00",
+    "estimatedTime": "11:38",
+    "status": "Вылетел",
+    "type": "departure"
+  },
+  {
+    "number": "TYA 4701",
+    "from": "Салехард",
+    "to": "Уфа",
+    "scheduledTime": "11:00",
+    "estimatedTime": "11:38",
+    "status": "Вылетел",
     "type": "departure"
   },
   {
@@ -86,7 +104,7 @@
     "to": "Сочи",
     "scheduledTime": "13:50",
     "estimatedTime": "13:50",
-    "status": "По расписанию",
+    "status": "Регистрация",
     "type": "departure"
   },
   {
@@ -139,8 +157,8 @@
     "from": "Москва / Домодедово",
     "to": "Салехард",
     "scheduledTime": "08:00",
-    "estimatedTime": "08:00",
-    "status": "По расписанию",
+    "estimatedTime": "08:06",
+    "status": "Рейс прибыл",
     "type": "departure"
   },
   {
@@ -148,8 +166,17 @@
     "from": "Тюмень",
     "to": "Салехард",
     "scheduledTime": "08:40",
-    "estimatedTime": "08:40",
-    "status": "По расписанию",
+    "estimatedTime": "09:09",
+    "status": "Рейс прибыл",
+    "type": "departure"
+  },
+  {
+    "number": "TYA 4701",
+    "from": "Уфа",
+    "to": "Салехард",
+    "scheduledTime": "08:50",
+    "estimatedTime": "08:41",
+    "status": "Рейс прибыл",
     "type": "departure"
   },
   {
@@ -220,8 +247,8 @@
     "from": "Санкт-Петербург",
     "to": "Салехард",
     "scheduledTime": "14:45",
-    "estimatedTime": "14:45",
-    "status": "По расписанию",
+    "estimatedTime": "14:35",
+    "status": "Ожидается",
     "type": "departure"
   },
   {
@@ -229,7 +256,25 @@
     "from": "Ханты-Мансийск",
     "to": "Салехард",
     "scheduledTime": "14:45",
-    "estimatedTime": "14:45",
+    "estimatedTime": "14:35",
+    "status": "Ожидается",
+    "type": "departure"
+  },
+  {
+    "number": "GZP 9615",
+    "from": "Салехард",
+    "to": "Москва / Внуково",
+    "scheduledTime": "15:54",
+    "estimatedTime": "15:54",
+    "status": "По расписанию",
+    "type": "departure"
+  },
+  {
+    "number": "GZP 9629",
+    "from": "Салехард",
+    "to": "Москва / Внуково",
+    "scheduledTime": "16:01",
+    "estimatedTime": "16:01",
     "status": "По расписанию",
     "type": "departure"
   },
@@ -238,8 +283,8 @@
     "from": "Москва / Шереметьево",
     "to": "Салехард",
     "scheduledTime": "16:05",
-    "estimatedTime": "16:05",
-    "status": "По расписанию",
+    "estimatedTime": "16:12",
+    "status": "Ожидается",
     "type": "departure"
   },
   {
@@ -247,8 +292,8 @@
     "from": "Новосибирск",
     "to": "Салехард",
     "scheduledTime": "16:20",
-    "estimatedTime": "16:20",
-    "status": "По расписанию",
+    "estimatedTime": "16:00",
+    "status": "Ожидается",
     "type": "departure"
   },
   {
@@ -274,8 +319,8 @@
     "from": "Салехард",
     "to": "Москва / Шереметьево",
     "scheduledTime": "09:15",
-    "estimatedTime": "09:15",
-    "status": "По расписанию",
+    "estimatedTime": "09:18",
+    "status": "Вылетел",
     "type": "arrival"
   },
   {
@@ -283,8 +328,8 @@
     "from": "Салехард",
     "to": "Новосибирск",
     "scheduledTime": "10:00",
-    "estimatedTime": "10:00",
-    "status": "По расписанию",
+    "estimatedTime": "10:16",
+    "status": "Вылетел",
     "type": "arrival"
   },
   {
@@ -292,8 +337,8 @@
     "from": "Салехард",
     "to": "Мужи",
     "scheduledTime": "10:20",
-    "estimatedTime": "10:20",
-    "status": "По расписанию",
+    "estimatedTime": "11:04",
+    "status": "Вылетел",
     "type": "arrival"
   },
   {
@@ -301,8 +346,8 @@
     "from": "Салехард",
     "to": "Горки",
     "scheduledTime": "10:20",
-    "estimatedTime": "10:20",
-    "status": "По расписанию",
+    "estimatedTime": "11:04",
+    "status": "Вылетел",
     "type": "arrival"
   },
   {
@@ -310,8 +355,8 @@
     "from": "Салехард",
     "to": "Азовы",
     "scheduledTime": "10:20",
-    "estimatedTime": "10:20",
-    "status": "По расписанию",
+    "estimatedTime": "11:04",
+    "status": "Вылетел",
     "type": "arrival"
   },
   {
@@ -319,8 +364,8 @@
     "from": "Салехард",
     "to": "Восяхово",
     "scheduledTime": "10:30",
-    "estimatedTime": "10:30",
-    "status": "По расписанию",
+    "estimatedTime": "11:17",
+    "status": "Вылетел",
     "type": "arrival"
   },
   {
@@ -328,8 +373,8 @@
     "from": "Салехард",
     "to": "Мужи",
     "scheduledTime": "10:30",
-    "estimatedTime": "10:30",
-    "status": "По расписанию",
+    "estimatedTime": "11:17",
+    "status": "Вылетел",
     "type": "arrival"
   },
   {
@@ -337,8 +382,8 @@
     "from": "Салехард",
     "to": "Шурышкары",
     "scheduledTime": "10:30",
-    "estimatedTime": "10:30",
-    "status": "По расписанию",
+    "estimatedTime": "11:17",
+    "status": "Вылетел",
     "type": "arrival"
   },
   {
@@ -346,8 +391,26 @@
     "from": "Салехард",
     "to": "Тюмень",
     "scheduledTime": "10:40",
-    "estimatedTime": "10:40",
-    "status": "По расписанию",
+    "estimatedTime": "10:50",
+    "status": "Вылетел",
+    "type": "arrival"
+  },
+  {
+    "number": "TYA 4701",
+    "from": "Бованенково(поселок)",
+    "to": "Салехард",
+    "scheduledTime": "11:00",
+    "estimatedTime": "11:38",
+    "status": "Вылетел",
+    "type": "arrival"
+  },
+  {
+    "number": "TYA 4701",
+    "from": "Салехард",
+    "to": "Уфа",
+    "scheduledTime": "11:00",
+    "estimatedTime": "11:38",
+    "status": "Вылетел",
     "type": "arrival"
   },
   {
@@ -356,7 +419,7 @@
     "to": "Сочи",
     "scheduledTime": "13:50",
     "estimatedTime": "13:50",
-    "status": "По расписанию",
+    "status": "Регистрация",
     "type": "arrival"
   },
   {
@@ -409,8 +472,8 @@
     "from": "Москва / Домодедово",
     "to": "Салехард",
     "scheduledTime": "08:00",
-    "estimatedTime": "08:00",
-    "status": "По расписанию",
+    "estimatedTime": "08:06",
+    "status": "Рейс прибыл",
     "type": "arrival"
   },
   {
@@ -418,8 +481,17 @@
     "from": "Тюмень",
     "to": "Салехард",
     "scheduledTime": "08:40",
-    "estimatedTime": "08:40",
-    "status": "По расписанию",
+    "estimatedTime": "09:09",
+    "status": "Рейс прибыл",
+    "type": "arrival"
+  },
+  {
+    "number": "TYA 4701",
+    "from": "Уфа",
+    "to": "Салехард",
+    "scheduledTime": "08:50",
+    "estimatedTime": "08:41",
+    "status": "Рейс прибыл",
     "type": "arrival"
   },
   {
@@ -490,8 +562,8 @@
     "from": "Санкт-Петербург",
     "to": "Салехард",
     "scheduledTime": "14:45",
-    "estimatedTime": "14:45",
-    "status": "По расписанию",
+    "estimatedTime": "14:35",
+    "status": "Ожидается",
     "type": "arrival"
   },
   {
@@ -499,7 +571,25 @@
     "from": "Ханты-Мансийск",
     "to": "Салехард",
     "scheduledTime": "14:45",
-    "estimatedTime": "14:45",
+    "estimatedTime": "14:35",
+    "status": "Ожидается",
+    "type": "arrival"
+  },
+  {
+    "number": "GZP 9615",
+    "from": "Москва / Внуково",
+    "to": "Салехард",
+    "scheduledTime": "15:54",
+    "estimatedTime": "15:54",
+    "status": "По расписанию",
+    "type": "arrival"
+  },
+  {
+    "number": "GZP 9629",
+    "from": "Москва / Внуково",
+    "to": "Салехард",
+    "scheduledTime": "16:01",
+    "estimatedTime": "16:01",
     "status": "По расписанию",
     "type": "arrival"
   },
@@ -508,8 +598,8 @@
     "from": "Москва / Шереметьево",
     "to": "Салехард",
     "scheduledTime": "16:05",
-    "estimatedTime": "16:05",
-    "status": "По расписанию",
+    "estimatedTime": "16:12",
+    "status": "Ожидается",
     "type": "arrival"
   },
   {
@@ -517,8 +607,8 @@
     "from": "Новосибирск",
     "to": "Салехард",
     "scheduledTime": "16:20",
-    "estimatedTime": "16:20",
-    "status": "По расписанию",
+    "estimatedTime": "16:00",
+    "status": "Ожидается",
     "type": "arrival"
   },
   {
