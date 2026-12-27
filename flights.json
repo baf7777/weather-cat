@@ -1,23 +1,5 @@
 [
   {
-    "number": "ЛА 131",
-    "from": "Салехард",
-    "to": "Москва / Шереметьево",
-    "scheduledTime": "09:15",
-    "estimatedTime": "09:27",
-    "status": "Вылетел",
-    "type": "departure"
-  },
-  {
-    "number": "ЛА 487",
-    "from": "Салехард",
-    "to": "Новосибирск",
-    "scheduledTime": "10:00",
-    "estimatedTime": "10:11",
-    "status": "Вылетел",
-    "type": "departure"
-  },
-  {
     "number": "ЯЛ 74Д",
     "from": "Салехард",
     "to": "Мужи",
@@ -72,48 +54,129 @@
     "type": "departure"
   },
   {
-    "number": "ЛА 909",
+    "number": "ЯЛ 68",
     "from": "Салехард",
-    "to": "Тюмень",
+    "to": "Яр-Сале",
+    "scheduledTime": "09:00",
+    "estimatedTime": "09:00",
+    "status": "По расписанию",
+    "type": "departure"
+  },
+  {
+    "number": "ЯЛ 68",
+    "from": "Салехард",
+    "to": "Сеяха",
+    "scheduledTime": "09:00",
+    "estimatedTime": "09:00",
+    "status": "По расписанию",
+    "type": "departure"
+  },
+  {
+    "number": "ЯЛ 68",
+    "from": "Салехард",
+    "to": "Мыс Каменный",
+    "scheduledTime": "09:00",
+    "estimatedTime": "09:00",
+    "status": "По расписанию",
+    "type": "departure"
+  },
+  {
+    "number": "ЛА 131",
+    "from": "Салехард",
+    "to": "Москва / Шереметьево",
+    "scheduledTime": "09:15",
+    "estimatedTime": "09:15",
+    "status": "По расписанию",
+    "type": "departure"
+  },
+  {
+    "number": "ЯЛ 56",
+    "from": "Салехард",
+    "to": "Новый Порт",
+    "scheduledTime": "09:20",
+    "estimatedTime": "09:20",
+    "status": "По расписанию",
+    "type": "departure"
+  },
+  {
+    "number": "ЯЛ 56",
+    "from": "Салехард",
+    "to": "Яр-Сале",
+    "scheduledTime": "09:20",
+    "estimatedTime": "09:20",
+    "status": "По расписанию",
+    "type": "departure"
+  },
+  {
+    "number": "ЯЛ 56",
+    "from": "Салехард",
+    "to": "Мыс Каменный",
+    "scheduledTime": "09:20",
+    "estimatedTime": "09:20",
+    "status": "По расписанию",
+    "type": "departure"
+  },
+  {
+    "number": "ЛА 21",
+    "from": "Салехард",
+    "to": "Новый Уренгой",
+    "scheduledTime": "09:40",
+    "estimatedTime": "09:40",
+    "status": "По расписанию",
+    "type": "departure"
+  },
+  {
+    "number": "ЛА 122",
+    "from": "Салехард",
+    "to": "Екатеринбург",
+    "scheduledTime": "10:20",
+    "estimatedTime": "10:20",
+    "status": "По расписанию",
+    "type": "departure"
+  },
+  {
+    "number": "ЯЛ 60",
+    "from": "Салехард",
+    "to": "Мужи",
+    "scheduledTime": "10:30",
+    "estimatedTime": "10:30",
+    "status": "По расписанию",
+    "type": "departure"
+  },
+  {
+    "number": "ЯЛ 60",
+    "from": "Салехард",
+    "to": "Овгорт",
+    "scheduledTime": "10:30",
+    "estimatedTime": "10:30",
+    "status": "По расписанию",
+    "type": "departure"
+  },
+  {
+    "number": "ЯЛ 30",
+    "from": "Салехард",
+    "to": "Яр-Сале",
     "scheduledTime": "10:40",
-    "estimatedTime": "10:43",
-    "status": "Вылетел",
+    "estimatedTime": "10:40",
+    "status": "По расписанию",
     "type": "departure"
   },
   {
-    "number": "ЛА 9845",
+    "number": "ЛА 9",
     "from": "Салехард",
     "to": "Тюмень",
-    "scheduledTime": "13:00",
-    "estimatedTime": "13:16",
-    "status": "Вылетел",
+    "scheduledTime": "10:50",
+    "estimatedTime": "10:50",
+    "status": "По расписанию",
     "type": "departure"
   },
   {
-    "number": "ЛА 485",
+    "number": "ЛА 17",
     "from": "Салехард",
-    "to": "Сочи",
-    "scheduledTime": "13:50",
-    "estimatedTime": "14:00",
-    "status": "Вылетел",
-    "type": "departure"
-  },
-  {
-    "number": "РГ 298",
-    "from": "Салехард",
-    "to": "Ханты-Мансийск",
-    "scheduledTime": "15:40",
-    "estimatedTime": "15:51",
-    "status": "Вылетел",
-    "type": "departure"
-  },
-  {
-    "number": "РГ 298",
-    "from": "Салехард",
-    "to": "Санкт-Петербург",
-    "scheduledTime": "15:40",
-    "estimatedTime": "15:51",
-    "status": "Вылетел",
+    "to": "Ноябрьск",
+    "scheduledTime": "13:30",
+    "estimatedTime": "13:30",
+    "status": "По расписанию",
     "type": "departure"
   },
   {
@@ -121,8 +184,8 @@
     "from": "Салехард",
     "to": "Москва / Домодедово",
     "scheduledTime": "17:40",
-    "estimatedTime": "17:42",
-    "status": "Вылетел",
+    "estimatedTime": "17:40",
+    "status": "По расписанию",
     "type": "departure"
   },
   {
@@ -131,52 +194,7 @@
     "to": "Тюмень",
     "scheduledTime": "18:20",
     "estimatedTime": "18:20",
-    "status": "Вылетел",
-    "type": "departure"
-  },
-  {
-    "number": "ЛА 855",
-    "from": "Салехард",
-    "to": "Санкт-Петербург",
-    "scheduledTime": "18:50",
-    "estimatedTime": "20:30",
-    "status": "Вылетел",
-    "type": "departure"
-  },
-  {
-    "number": "ЛА 32",
-    "from": "Москва / Домодедово",
-    "to": "Салехард",
-    "scheduledTime": "08:00",
-    "estimatedTime": "08:02",
-    "status": "Рейс прибыл",
-    "type": "departure"
-  },
-  {
-    "number": "ЛА 10",
-    "from": "Тюмень",
-    "to": "Салехард",
-    "scheduledTime": "08:40",
-    "estimatedTime": "08:50",
-    "status": "Рейс прибыл",
-    "type": "departure"
-  },
-  {
-    "number": "ЛА 9846",
-    "from": "Тюмень",
-    "to": "Салехард",
-    "scheduledTime": "12:00",
-    "estimatedTime": "12:08",
-    "status": "Рейс прибыл",
-    "type": "departure"
-  },
-  {
-    "number": "ЛА 486",
-    "from": "Сочи",
-    "to": "Салехард",
-    "scheduledTime": "12:40",
-    "estimatedTime": "12:32",
-    "status": "Рейс прибыл",
+    "status": "По расписанию",
     "type": "departure"
   },
   {
@@ -234,76 +252,148 @@
     "type": "departure"
   },
   {
-    "number": "РГ 297",
-    "from": "Санкт-Петербург",
+    "number": "ЛА 32",
+    "from": "Москва / Домодедово",
     "to": "Салехард",
-    "scheduledTime": "14:45",
-    "estimatedTime": "15:05",
-    "status": "Рейс прибыл",
+    "scheduledTime": "08:00",
+    "estimatedTime": "08:00",
+    "status": "По расписанию",
     "type": "departure"
   },
   {
-    "number": "РГ 297",
-    "from": "Ханты-Мансийск",
+    "number": "ЛА 10",
+    "from": "Тюмень",
     "to": "Салехард",
-    "scheduledTime": "14:45",
-    "estimatedTime": "15:05",
-    "status": "Рейс прибыл",
+    "scheduledTime": "08:40",
+    "estimatedTime": "08:40",
+    "status": "По расписанию",
+    "type": "departure"
+  },
+  {
+    "number": "ЯЛ 31",
+    "from": "Яр-Сале",
+    "to": "Салехард",
+    "scheduledTime": "12:30",
+    "estimatedTime": "12:30",
+    "status": "По расписанию",
+    "type": "departure"
+  },
+  {
+    "number": "ЛА 22",
+    "from": "Новый Уренгой",
+    "to": "Салехард",
+    "scheduledTime": "12:40",
+    "estimatedTime": "12:40",
+    "status": "По расписанию",
+    "type": "departure"
+  },
+  {
+    "number": "ЯЛ 61",
+    "from": "Мужи",
+    "to": "Салехард",
+    "scheduledTime": "13:25",
+    "estimatedTime": "13:25",
+    "status": "По расписанию",
+    "type": "departure"
+  },
+  {
+    "number": "ЯЛ 61",
+    "from": "Овгорт",
+    "to": "Салехард",
+    "scheduledTime": "13:25",
+    "estimatedTime": "13:25",
+    "status": "По расписанию",
+    "type": "departure"
+  },
+  {
+    "number": "ЯЛ 57",
+    "from": "Мыс Каменный",
+    "to": "Салехард",
+    "scheduledTime": "14:20",
+    "estimatedTime": "14:20",
+    "status": "По расписанию",
+    "type": "departure"
+  },
+  {
+    "number": "ЯЛ 57",
+    "from": "Новый Порт",
+    "to": "Салехард",
+    "scheduledTime": "14:20",
+    "estimatedTime": "14:20",
+    "status": "По расписанию",
+    "type": "departure"
+  },
+  {
+    "number": "ЯЛ 57",
+    "from": "Яр-Сале",
+    "to": "Салехард",
+    "scheduledTime": "14:20",
+    "estimatedTime": "14:20",
+    "status": "По расписанию",
+    "type": "departure"
+  },
+  {
+    "number": "ЛА 121",
+    "from": "Екатеринбург",
+    "to": "Салехард",
+    "scheduledTime": "15:40",
+    "estimatedTime": "15:40",
+    "status": "По расписанию",
+    "type": "departure"
+  },
+  {
+    "number": "ЛА 18",
+    "from": "Ноябрьск",
+    "to": "Салехард",
+    "scheduledTime": "16:20",
+    "estimatedTime": "16:20",
+    "status": "По расписанию",
+    "type": "departure"
+  },
+  {
+    "number": "ЯЛ 69",
+    "from": "Мыс Каменный",
+    "to": "Салехард",
+    "scheduledTime": "16:20",
+    "estimatedTime": "16:20",
+    "status": "По расписанию",
+    "type": "departure"
+  },
+  {
+    "number": "ЯЛ 69",
+    "from": "Сеяха",
+    "to": "Салехард",
+    "scheduledTime": "16:20",
+    "estimatedTime": "16:20",
+    "status": "По расписанию",
+    "type": "departure"
+  },
+  {
+    "number": "ЯЛ 69",
+    "from": "Яр-Сале",
+    "to": "Салехард",
+    "scheduledTime": "16:20",
+    "estimatedTime": "16:20",
+    "status": "По расписанию",
     "type": "departure"
   },
   {
     "number": "ЛА 132",
     "from": "Москва / Шереметьево",
     "to": "Салехард",
-    "scheduledTime": "16:05",
-    "estimatedTime": "16:35",
-    "status": "Рейс прибыл",
+    "scheduledTime": "16:30",
+    "estimatedTime": "16:30",
+    "status": "По расписанию",
     "type": "departure"
   },
   {
-    "number": "ЛА 488",
-    "from": "Новосибирск",
-    "to": "Салехард",
-    "scheduledTime": "16:20",
-    "estimatedTime": "16:05",
-    "status": "Рейс прибыл",
-    "type": "departure"
-  },
-  {
-    "number": "ЛА 956",
+    "number": "ЛА 46",
     "from": "Тюмень",
     "to": "Салехард",
-    "scheduledTime": "17:00",
-    "estimatedTime": "16:43",
-    "status": "Рейс прибыл",
+    "scheduledTime": "16:50",
+    "estimatedTime": "16:50",
+    "status": "По расписанию",
     "type": "departure"
-  },
-  {
-    "number": "ЛА 856",
-    "from": "Санкт-Петербург",
-    "to": "Салехард",
-    "scheduledTime": "17:20",
-    "estimatedTime": "18:33",
-    "status": "Рейс прибыл",
-    "type": "departure"
-  },
-  {
-    "number": "ЛА 131",
-    "from": "Салехард",
-    "to": "Москва / Шереметьево",
-    "scheduledTime": "09:15",
-    "estimatedTime": "09:27",
-    "status": "Вылетел",
-    "type": "arrival"
-  },
-  {
-    "number": "ЛА 487",
-    "from": "Салехард",
-    "to": "Новосибирск",
-    "scheduledTime": "10:00",
-    "estimatedTime": "10:11",
-    "status": "Вылетел",
-    "type": "arrival"
   },
   {
     "number": "ЯЛ 74Д",
@@ -360,48 +450,129 @@
     "type": "arrival"
   },
   {
-    "number": "ЛА 909",
+    "number": "ЯЛ 68",
     "from": "Салехард",
-    "to": "Тюмень",
+    "to": "Яр-Сале",
+    "scheduledTime": "09:00",
+    "estimatedTime": "09:00",
+    "status": "По расписанию",
+    "type": "arrival"
+  },
+  {
+    "number": "ЯЛ 68",
+    "from": "Салехард",
+    "to": "Сеяха",
+    "scheduledTime": "09:00",
+    "estimatedTime": "09:00",
+    "status": "По расписанию",
+    "type": "arrival"
+  },
+  {
+    "number": "ЯЛ 68",
+    "from": "Салехард",
+    "to": "Мыс Каменный",
+    "scheduledTime": "09:00",
+    "estimatedTime": "09:00",
+    "status": "По расписанию",
+    "type": "arrival"
+  },
+  {
+    "number": "ЛА 131",
+    "from": "Салехард",
+    "to": "Москва / Шереметьево",
+    "scheduledTime": "09:15",
+    "estimatedTime": "09:15",
+    "status": "По расписанию",
+    "type": "arrival"
+  },
+  {
+    "number": "ЯЛ 56",
+    "from": "Салехард",
+    "to": "Новый Порт",
+    "scheduledTime": "09:20",
+    "estimatedTime": "09:20",
+    "status": "По расписанию",
+    "type": "arrival"
+  },
+  {
+    "number": "ЯЛ 56",
+    "from": "Салехард",
+    "to": "Яр-Сале",
+    "scheduledTime": "09:20",
+    "estimatedTime": "09:20",
+    "status": "По расписанию",
+    "type": "arrival"
+  },
+  {
+    "number": "ЯЛ 56",
+    "from": "Салехард",
+    "to": "Мыс Каменный",
+    "scheduledTime": "09:20",
+    "estimatedTime": "09:20",
+    "status": "По расписанию",
+    "type": "arrival"
+  },
+  {
+    "number": "ЛА 21",
+    "from": "Салехард",
+    "to": "Новый Уренгой",
+    "scheduledTime": "09:40",
+    "estimatedTime": "09:40",
+    "status": "По расписанию",
+    "type": "arrival"
+  },
+  {
+    "number": "ЛА 122",
+    "from": "Салехард",
+    "to": "Екатеринбург",
+    "scheduledTime": "10:20",
+    "estimatedTime": "10:20",
+    "status": "По расписанию",
+    "type": "arrival"
+  },
+  {
+    "number": "ЯЛ 60",
+    "from": "Салехард",
+    "to": "Мужи",
+    "scheduledTime": "10:30",
+    "estimatedTime": "10:30",
+    "status": "По расписанию",
+    "type": "arrival"
+  },
+  {
+    "number": "ЯЛ 60",
+    "from": "Салехард",
+    "to": "Овгорт",
+    "scheduledTime": "10:30",
+    "estimatedTime": "10:30",
+    "status": "По расписанию",
+    "type": "arrival"
+  },
+  {
+    "number": "ЯЛ 30",
+    "from": "Салехард",
+    "to": "Яр-Сале",
     "scheduledTime": "10:40",
-    "estimatedTime": "10:43",
-    "status": "Вылетел",
+    "estimatedTime": "10:40",
+    "status": "По расписанию",
     "type": "arrival"
   },
   {
-    "number": "ЛА 9845",
+    "number": "ЛА 9",
     "from": "Салехард",
     "to": "Тюмень",
-    "scheduledTime": "13:00",
-    "estimatedTime": "13:16",
-    "status": "Вылетел",
+    "scheduledTime": "10:50",
+    "estimatedTime": "10:50",
+    "status": "По расписанию",
     "type": "arrival"
   },
   {
-    "number": "ЛА 485",
+    "number": "ЛА 17",
     "from": "Салехард",
-    "to": "Сочи",
-    "scheduledTime": "13:50",
-    "estimatedTime": "14:00",
-    "status": "Вылетел",
-    "type": "arrival"
-  },
-  {
-    "number": "РГ 298",
-    "from": "Салехард",
-    "to": "Ханты-Мансийск",
-    "scheduledTime": "15:40",
-    "estimatedTime": "15:51",
-    "status": "Вылетел",
-    "type": "arrival"
-  },
-  {
-    "number": "РГ 298",
-    "from": "Салехард",
-    "to": "Санкт-Петербург",
-    "scheduledTime": "15:40",
-    "estimatedTime": "15:51",
-    "status": "Вылетел",
+    "to": "Ноябрьск",
+    "scheduledTime": "13:30",
+    "estimatedTime": "13:30",
+    "status": "По расписанию",
     "type": "arrival"
   },
   {
@@ -409,8 +580,8 @@
     "from": "Салехард",
     "to": "Москва / Домодедово",
     "scheduledTime": "17:40",
-    "estimatedTime": "17:42",
-    "status": "Вылетел",
+    "estimatedTime": "17:40",
+    "status": "По расписанию",
     "type": "arrival"
   },
   {
@@ -419,52 +590,7 @@
     "to": "Тюмень",
     "scheduledTime": "18:20",
     "estimatedTime": "18:20",
-    "status": "Вылетел",
-    "type": "arrival"
-  },
-  {
-    "number": "ЛА 855",
-    "from": "Салехард",
-    "to": "Санкт-Петербург",
-    "scheduledTime": "18:50",
-    "estimatedTime": "20:30",
-    "status": "Вылетел",
-    "type": "arrival"
-  },
-  {
-    "number": "ЛА 32",
-    "from": "Москва / Домодедово",
-    "to": "Салехард",
-    "scheduledTime": "08:00",
-    "estimatedTime": "08:02",
-    "status": "Рейс прибыл",
-    "type": "arrival"
-  },
-  {
-    "number": "ЛА 10",
-    "from": "Тюмень",
-    "to": "Салехард",
-    "scheduledTime": "08:40",
-    "estimatedTime": "08:50",
-    "status": "Рейс прибыл",
-    "type": "arrival"
-  },
-  {
-    "number": "ЛА 9846",
-    "from": "Тюмень",
-    "to": "Салехард",
-    "scheduledTime": "12:00",
-    "estimatedTime": "12:08",
-    "status": "Рейс прибыл",
-    "type": "arrival"
-  },
-  {
-    "number": "ЛА 486",
-    "from": "Сочи",
-    "to": "Салехард",
-    "scheduledTime": "12:40",
-    "estimatedTime": "12:32",
-    "status": "Рейс прибыл",
+    "status": "По расписанию",
     "type": "arrival"
   },
   {
@@ -522,57 +648,147 @@
     "type": "arrival"
   },
   {
-    "number": "РГ 297",
-    "from": "Санкт-Петербург",
+    "number": "ЛА 32",
+    "from": "Москва / Домодедово",
     "to": "Салехард",
-    "scheduledTime": "14:45",
-    "estimatedTime": "15:05",
-    "status": "Рейс прибыл",
+    "scheduledTime": "08:00",
+    "estimatedTime": "08:00",
+    "status": "По расписанию",
     "type": "arrival"
   },
   {
-    "number": "РГ 297",
-    "from": "Ханты-Мансийск",
+    "number": "ЛА 10",
+    "from": "Тюмень",
     "to": "Салехард",
-    "scheduledTime": "14:45",
-    "estimatedTime": "15:05",
-    "status": "Рейс прибыл",
+    "scheduledTime": "08:40",
+    "estimatedTime": "08:40",
+    "status": "По расписанию",
+    "type": "arrival"
+  },
+  {
+    "number": "ЯЛ 31",
+    "from": "Яр-Сале",
+    "to": "Салехард",
+    "scheduledTime": "12:30",
+    "estimatedTime": "12:30",
+    "status": "По расписанию",
+    "type": "arrival"
+  },
+  {
+    "number": "ЛА 22",
+    "from": "Новый Уренгой",
+    "to": "Салехард",
+    "scheduledTime": "12:40",
+    "estimatedTime": "12:40",
+    "status": "По расписанию",
+    "type": "arrival"
+  },
+  {
+    "number": "ЯЛ 61",
+    "from": "Мужи",
+    "to": "Салехард",
+    "scheduledTime": "13:25",
+    "estimatedTime": "13:25",
+    "status": "По расписанию",
+    "type": "arrival"
+  },
+  {
+    "number": "ЯЛ 61",
+    "from": "Овгорт",
+    "to": "Салехард",
+    "scheduledTime": "13:25",
+    "estimatedTime": "13:25",
+    "status": "По расписанию",
+    "type": "arrival"
+  },
+  {
+    "number": "ЯЛ 57",
+    "from": "Мыс Каменный",
+    "to": "Салехард",
+    "scheduledTime": "14:20",
+    "estimatedTime": "14:20",
+    "status": "По расписанию",
+    "type": "arrival"
+  },
+  {
+    "number": "ЯЛ 57",
+    "from": "Новый Порт",
+    "to": "Салехард",
+    "scheduledTime": "14:20",
+    "estimatedTime": "14:20",
+    "status": "По расписанию",
+    "type": "arrival"
+  },
+  {
+    "number": "ЯЛ 57",
+    "from": "Яр-Сале",
+    "to": "Салехард",
+    "scheduledTime": "14:20",
+    "estimatedTime": "14:20",
+    "status": "По расписанию",
+    "type": "arrival"
+  },
+  {
+    "number": "ЛА 121",
+    "from": "Екатеринбург",
+    "to": "Салехард",
+    "scheduledTime": "15:40",
+    "estimatedTime": "15:40",
+    "status": "По расписанию",
+    "type": "arrival"
+  },
+  {
+    "number": "ЛА 18",
+    "from": "Ноябрьск",
+    "to": "Салехард",
+    "scheduledTime": "16:20",
+    "estimatedTime": "16:20",
+    "status": "По расписанию",
+    "type": "arrival"
+  },
+  {
+    "number": "ЯЛ 69",
+    "from": "Мыс Каменный",
+    "to": "Салехард",
+    "scheduledTime": "16:20",
+    "estimatedTime": "16:20",
+    "status": "По расписанию",
+    "type": "arrival"
+  },
+  {
+    "number": "ЯЛ 69",
+    "from": "Сеяха",
+    "to": "Салехард",
+    "scheduledTime": "16:20",
+    "estimatedTime": "16:20",
+    "status": "По расписанию",
+    "type": "arrival"
+  },
+  {
+    "number": "ЯЛ 69",
+    "from": "Яр-Сале",
+    "to": "Салехард",
+    "scheduledTime": "16:20",
+    "estimatedTime": "16:20",
+    "status": "По расписанию",
     "type": "arrival"
   },
   {
     "number": "ЛА 132",
     "from": "Москва / Шереметьево",
     "to": "Салехард",
-    "scheduledTime": "16:05",
-    "estimatedTime": "16:35",
-    "status": "Рейс прибыл",
+    "scheduledTime": "16:30",
+    "estimatedTime": "16:30",
+    "status": "По расписанию",
     "type": "arrival"
   },
   {
-    "number": "ЛА 488",
-    "from": "Новосибирск",
-    "to": "Салехард",
-    "scheduledTime": "16:20",
-    "estimatedTime": "16:05",
-    "status": "Рейс прибыл",
-    "type": "arrival"
-  },
-  {
-    "number": "ЛА 956",
+    "number": "ЛА 46",
     "from": "Тюмень",
     "to": "Салехард",
-    "scheduledTime": "17:00",
-    "estimatedTime": "16:43",
-    "status": "Рейс прибыл",
-    "type": "arrival"
-  },
-  {
-    "number": "ЛА 856",
-    "from": "Санкт-Петербург",
-    "to": "Салехард",
-    "scheduledTime": "17:20",
-    "estimatedTime": "18:33",
-    "status": "Рейс прибыл",
+    "scheduledTime": "16:50",
+    "estimatedTime": "16:50",
+    "status": "По расписанию",
     "type": "arrival"
   }
 ]
