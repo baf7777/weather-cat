@@ -4,8 +4,8 @@
     "from": "Салехард",
     "to": "Сеяха",
     "scheduledTime": "09:00",
-    "estimatedTime": "09:00",
-    "status": "По расписанию",
+    "estimatedTime": "15:00",
+    "status": "Задерживается",
     "type": "departure"
   },
   {
@@ -13,8 +13,8 @@
     "from": "Салехард",
     "to": "Москва / Шереметьево",
     "scheduledTime": "09:15",
-    "estimatedTime": "09:15",
-    "status": "Регистрация",
+    "estimatedTime": "09:37",
+    "status": "Вылетел",
     "type": "departure"
   },
   {
@@ -22,8 +22,8 @@
     "from": "Салехард",
     "to": "Салемал",
     "scheduledTime": "09:30",
-    "estimatedTime": "09:30",
-    "status": "По расписанию",
+    "estimatedTime": "15:00",
+    "status": "Задерживается",
     "type": "departure"
   },
   {
@@ -31,8 +31,8 @@
     "from": "Салехард",
     "to": "Яр-Сале",
     "scheduledTime": "09:30",
-    "estimatedTime": "09:30",
-    "status": "По расписанию",
+    "estimatedTime": "15:00",
+    "status": "Задерживается",
     "type": "departure"
   },
   {
@@ -40,8 +40,8 @@
     "from": "Салехард",
     "to": "Панаевск",
     "scheduledTime": "09:30",
-    "estimatedTime": "09:30",
-    "status": "По расписанию",
+    "estimatedTime": "15:00",
+    "status": "Задерживается",
     "type": "departure"
   },
   {
@@ -49,8 +49,8 @@
     "from": "Салехард",
     "to": "Омск",
     "scheduledTime": "10:00",
-    "estimatedTime": "10:00",
-    "status": "По расписанию",
+    "estimatedTime": "10:21",
+    "status": "Вылетел",
     "type": "departure"
   },
   {
@@ -58,8 +58,8 @@
     "from": "Салехард",
     "to": "Лопхари",
     "scheduledTime": "10:30",
-    "estimatedTime": "10:30",
-    "status": "По расписанию",
+    "estimatedTime": "15:00",
+    "status": "Задерживается",
     "type": "departure"
   },
   {
@@ -67,8 +67,8 @@
     "from": "Салехард",
     "to": "Мужи",
     "scheduledTime": "10:30",
-    "estimatedTime": "10:30",
-    "status": "По расписанию",
+    "estimatedTime": "15:00",
+    "status": "Задерживается",
     "type": "departure"
   },
   {
@@ -76,8 +76,8 @@
     "from": "Салехард",
     "to": "Тюмень",
     "scheduledTime": "10:40",
-    "estimatedTime": "10:40",
-    "status": "По расписанию",
+    "estimatedTime": "10:41",
+    "status": "Вылетел",
     "type": "departure"
   },
   {
@@ -85,8 +85,8 @@
     "from": "Салехард",
     "to": "Ханты-Мансийск",
     "scheduledTime": "11:10",
-    "estimatedTime": "11:10",
-    "status": "По расписанию",
+    "estimatedTime": "12:27",
+    "status": "Вылетел",
     "type": "departure"
   },
   {
@@ -94,8 +94,8 @@
     "from": "Салехард",
     "to": "Санкт-Петербург",
     "scheduledTime": "11:10",
-    "estimatedTime": "11:10",
-    "status": "По расписанию",
+    "estimatedTime": "12:27",
+    "status": "Вылетел",
     "type": "departure"
   },
   {
@@ -103,8 +103,8 @@
     "from": "Салехард",
     "to": "Тюмень",
     "scheduledTime": "13:00",
-    "estimatedTime": "13:00",
-    "status": "По расписанию",
+    "estimatedTime": "13:18",
+    "status": "Вылетел",
     "type": "departure"
   },
   {
@@ -154,8 +154,8 @@
   },
   {
     "number": "ЯЛ 75Д",
-    "from": "Салехард",
-    "to": "Азовы",
+    "from": "Азовы",
+    "to": "Салехард",
     "scheduledTime": "13:15",
     "estimatedTime": "13:15",
     "status": "Задерживается",
@@ -265,8 +265,8 @@
     "from": "Москва / Домодедово",
     "to": "Салехард",
     "scheduledTime": "08:00",
-    "estimatedTime": "08:32",
-    "status": "Задерживается",
+    "estimatedTime": "08:18",
+    "status": "Рейс прибыл",
     "type": "departure"
   },
   {
@@ -274,8 +274,8 @@
     "from": "Тюмень",
     "to": "Салехард",
     "scheduledTime": "08:40",
-    "estimatedTime": "08:31",
-    "status": "Ожидается",
+    "estimatedTime": "08:34",
+    "status": "Рейс прибыл",
     "type": "departure"
   },
   {
@@ -283,8 +283,8 @@
     "from": "Санкт-Петербург",
     "to": "Салехард",
     "scheduledTime": "10:00",
-    "estimatedTime": "09:53",
-    "status": "Ожидается",
+    "estimatedTime": "11:40",
+    "status": "Рейс прибыл",
     "type": "departure"
   },
   {
@@ -292,8 +292,8 @@
     "from": "Ханты-Мансийск",
     "to": "Салехард",
     "scheduledTime": "10:00",
-    "estimatedTime": "09:53",
-    "status": "Ожидается",
+    "estimatedTime": "11:40",
+    "status": "Рейс прибыл",
     "type": "departure"
   },
   {
@@ -301,8 +301,8 @@
     "from": "Тюмень",
     "to": "Салехард",
     "scheduledTime": "12:00",
-    "estimatedTime": "11:41",
-    "status": "Ожидается",
+    "estimatedTime": "11:48",
+    "status": "Рейс прибыл",
     "type": "departure"
   },
   {
@@ -311,7 +311,7 @@
     "to": "Салехард",
     "scheduledTime": "12:35",
     "estimatedTime": "12:35",
-    "status": "По расписанию",
+    "status": "Задерживается",
     "type": "departure"
   },
   {
@@ -320,7 +320,7 @@
     "to": "Салехард",
     "scheduledTime": "12:35",
     "estimatedTime": "12:35",
-    "status": "По расписанию",
+    "status": "Задерживается",
     "type": "departure"
   },
   {
@@ -329,7 +329,7 @@
     "to": "Салехард",
     "scheduledTime": "12:35",
     "estimatedTime": "12:35",
-    "status": "По расписанию",
+    "status": "Задерживается",
     "type": "departure"
   },
   {
@@ -338,7 +338,7 @@
     "to": "Салехард",
     "scheduledTime": "13:05",
     "estimatedTime": "13:05",
-    "status": "По расписанию",
+    "status": "Задерживается",
     "type": "departure"
   },
   {
@@ -347,7 +347,7 @@
     "to": "Салехард",
     "scheduledTime": "13:05",
     "estimatedTime": "13:05",
-    "status": "По расписанию",
+    "status": "Задерживается",
     "type": "departure"
   },
   {
@@ -356,16 +356,16 @@
     "to": "Салехард",
     "scheduledTime": "15:10",
     "estimatedTime": "15:10",
-    "status": "По расписанию",
+    "status": "Ожидается",
     "type": "departure"
   },
   {
     "number": "ЛА 418",
     "from": "Омск",
     "to": "Салехард",
-    "scheduledTime": "15:40",
-    "estimatedTime": "15:27",
-    "status": "Ожидается",
+    "scheduledTime": "15:30",
+    "estimatedTime": "15:47",
+    "status": "Задерживается",
     "type": "departure"
   },
   {
@@ -373,8 +373,8 @@
     "from": "Москва / Шереметьево",
     "to": "Салехард",
     "scheduledTime": "16:05",
-    "estimatedTime": "15:59",
-    "status": "Ожидается",
+    "estimatedTime": "16:27",
+    "status": "Задерживается",
     "type": "departure"
   },
   {
@@ -382,8 +382,8 @@
     "from": "Тюмень",
     "to": "Салехард",
     "scheduledTime": "16:50",
-    "estimatedTime": "16:50",
-    "status": "По расписанию",
+    "estimatedTime": "16:36",
+    "status": "Ожидается",
     "type": "departure"
   },
   {
@@ -391,8 +391,8 @@
     "from": "Салехард",
     "to": "Сеяха",
     "scheduledTime": "09:00",
-    "estimatedTime": "09:00",
-    "status": "По расписанию",
+    "estimatedTime": "15:00",
+    "status": "Задерживается",
     "type": "arrival"
   },
   {
@@ -400,8 +400,8 @@
     "from": "Салехард",
     "to": "Москва / Шереметьево",
     "scheduledTime": "09:15",
-    "estimatedTime": "09:15",
-    "status": "Регистрация",
+    "estimatedTime": "09:37",
+    "status": "Вылетел",
     "type": "arrival"
   },
   {
@@ -409,8 +409,8 @@
     "from": "Салехард",
     "to": "Салемал",
     "scheduledTime": "09:30",
-    "estimatedTime": "09:30",
-    "status": "По расписанию",
+    "estimatedTime": "15:00",
+    "status": "Задерживается",
     "type": "arrival"
   },
   {
@@ -418,8 +418,8 @@
     "from": "Салехард",
     "to": "Яр-Сале",
     "scheduledTime": "09:30",
-    "estimatedTime": "09:30",
-    "status": "По расписанию",
+    "estimatedTime": "15:00",
+    "status": "Задерживается",
     "type": "arrival"
   },
   {
@@ -427,8 +427,8 @@
     "from": "Салехард",
     "to": "Панаевск",
     "scheduledTime": "09:30",
-    "estimatedTime": "09:30",
-    "status": "По расписанию",
+    "estimatedTime": "15:00",
+    "status": "Задерживается",
     "type": "arrival"
   },
   {
@@ -436,8 +436,8 @@
     "from": "Салехард",
     "to": "Омск",
     "scheduledTime": "10:00",
-    "estimatedTime": "10:00",
-    "status": "По расписанию",
+    "estimatedTime": "10:21",
+    "status": "Вылетел",
     "type": "arrival"
   },
   {
@@ -445,8 +445,8 @@
     "from": "Салехард",
     "to": "Лопхари",
     "scheduledTime": "10:30",
-    "estimatedTime": "10:30",
-    "status": "По расписанию",
+    "estimatedTime": "15:00",
+    "status": "Задерживается",
     "type": "arrival"
   },
   {
@@ -454,8 +454,8 @@
     "from": "Салехард",
     "to": "Мужи",
     "scheduledTime": "10:30",
-    "estimatedTime": "10:30",
-    "status": "По расписанию",
+    "estimatedTime": "15:00",
+    "status": "Задерживается",
     "type": "arrival"
   },
   {
@@ -463,8 +463,8 @@
     "from": "Салехард",
     "to": "Тюмень",
     "scheduledTime": "10:40",
-    "estimatedTime": "10:40",
-    "status": "По расписанию",
+    "estimatedTime": "10:41",
+    "status": "Вылетел",
     "type": "arrival"
   },
   {
@@ -472,8 +472,8 @@
     "from": "Салехард",
     "to": "Ханты-Мансийск",
     "scheduledTime": "11:10",
-    "estimatedTime": "11:10",
-    "status": "По расписанию",
+    "estimatedTime": "12:27",
+    "status": "Вылетел",
     "type": "arrival"
   },
   {
@@ -481,8 +481,8 @@
     "from": "Салехард",
     "to": "Санкт-Петербург",
     "scheduledTime": "11:10",
-    "estimatedTime": "11:10",
-    "status": "По расписанию",
+    "estimatedTime": "12:27",
+    "status": "Вылетел",
     "type": "arrival"
   },
   {
@@ -490,8 +490,8 @@
     "from": "Салехард",
     "to": "Тюмень",
     "scheduledTime": "13:00",
-    "estimatedTime": "13:00",
-    "status": "По расписанию",
+    "estimatedTime": "13:18",
+    "status": "Вылетел",
     "type": "arrival"
   },
   {
@@ -652,8 +652,8 @@
     "from": "Москва / Домодедово",
     "to": "Салехард",
     "scheduledTime": "08:00",
-    "estimatedTime": "08:32",
-    "status": "Задерживается",
+    "estimatedTime": "08:18",
+    "status": "Рейс прибыл",
     "type": "arrival"
   },
   {
@@ -661,8 +661,8 @@
     "from": "Тюмень",
     "to": "Салехард",
     "scheduledTime": "08:40",
-    "estimatedTime": "08:31",
-    "status": "Ожидается",
+    "estimatedTime": "08:34",
+    "status": "Рейс прибыл",
     "type": "arrival"
   },
   {
@@ -670,8 +670,8 @@
     "from": "Санкт-Петербург",
     "to": "Салехард",
     "scheduledTime": "10:00",
-    "estimatedTime": "09:53",
-    "status": "Ожидается",
+    "estimatedTime": "11:40",
+    "status": "Рейс прибыл",
     "type": "arrival"
   },
   {
@@ -679,8 +679,8 @@
     "from": "Ханты-Мансийск",
     "to": "Салехард",
     "scheduledTime": "10:00",
-    "estimatedTime": "09:53",
-    "status": "Ожидается",
+    "estimatedTime": "11:40",
+    "status": "Рейс прибыл",
     "type": "arrival"
   },
   {
@@ -688,8 +688,8 @@
     "from": "Тюмень",
     "to": "Салехард",
     "scheduledTime": "12:00",
-    "estimatedTime": "11:41",
-    "status": "Ожидается",
+    "estimatedTime": "11:48",
+    "status": "Рейс прибыл",
     "type": "arrival"
   },
   {
@@ -698,7 +698,7 @@
     "to": "Салехард",
     "scheduledTime": "12:35",
     "estimatedTime": "12:35",
-    "status": "По расписанию",
+    "status": "Задерживается",
     "type": "arrival"
   },
   {
@@ -707,7 +707,7 @@
     "to": "Салехард",
     "scheduledTime": "12:35",
     "estimatedTime": "12:35",
-    "status": "По расписанию",
+    "status": "Задерживается",
     "type": "arrival"
   },
   {
@@ -716,7 +716,7 @@
     "to": "Салехард",
     "scheduledTime": "12:35",
     "estimatedTime": "12:35",
-    "status": "По расписанию",
+    "status": "Задерживается",
     "type": "arrival"
   },
   {
@@ -725,7 +725,7 @@
     "to": "Салехард",
     "scheduledTime": "13:05",
     "estimatedTime": "13:05",
-    "status": "По расписанию",
+    "status": "Задерживается",
     "type": "arrival"
   },
   {
@@ -734,7 +734,7 @@
     "to": "Салехард",
     "scheduledTime": "13:05",
     "estimatedTime": "13:05",
-    "status": "По расписанию",
+    "status": "Задерживается",
     "type": "arrival"
   },
   {
@@ -743,16 +743,16 @@
     "to": "Салехард",
     "scheduledTime": "15:10",
     "estimatedTime": "15:10",
-    "status": "По расписанию",
+    "status": "Ожидается",
     "type": "arrival"
   },
   {
     "number": "ЛА 418",
     "from": "Омск",
     "to": "Салехард",
-    "scheduledTime": "15:40",
-    "estimatedTime": "15:27",
-    "status": "Ожидается",
+    "scheduledTime": "15:30",
+    "estimatedTime": "15:47",
+    "status": "Задерживается",
     "type": "arrival"
   },
   {
@@ -760,8 +760,8 @@
     "from": "Москва / Шереметьево",
     "to": "Салехард",
     "scheduledTime": "16:05",
-    "estimatedTime": "15:59",
-    "status": "Ожидается",
+    "estimatedTime": "16:27",
+    "status": "Задерживается",
     "type": "arrival"
   },
   {
@@ -769,8 +769,8 @@
     "from": "Тюмень",
     "to": "Салехард",
     "scheduledTime": "16:50",
-    "estimatedTime": "16:50",
-    "status": "По расписанию",
+    "estimatedTime": "16:36",
+    "status": "Ожидается",
     "type": "arrival"
   }
 ]
