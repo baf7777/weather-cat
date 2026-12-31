@@ -36,12 +36,12 @@
     "type": "departure"
   },
   {
-    "number": "ЛА 437",
+    "number": "YC 437",
     "from": "Салехард",
     "to": "Уфа",
     "scheduledTime": "12:25",
-    "estimatedTime": "12:25",
-    "status": "Регистрация",
+    "estimatedTime": "13:08",
+    "status": "Вылетел",
     "type": "departure"
   },
   {
@@ -49,8 +49,8 @@
     "from": "Салехард",
     "to": "Тюмень",
     "scheduledTime": "13:00",
-    "estimatedTime": "13:00",
-    "status": "По расписанию",
+    "estimatedTime": "13:03",
+    "status": "Вылетел",
     "type": "departure"
   },
   {
@@ -59,7 +59,7 @@
     "to": "Тюмень",
     "scheduledTime": "17:20",
     "estimatedTime": "17:20",
-    "status": "По расписанию",
+    "status": "Вылетел",
     "type": "departure"
   },
   {
@@ -94,8 +94,8 @@
     "from": "Уфа",
     "to": "Салехард",
     "scheduledTime": "11:25",
-    "estimatedTime": "11:39",
-    "status": "Задерживается",
+    "estimatedTime": "11:49",
+    "status": "Рейс прибыл",
     "type": "departure"
   },
   {
@@ -103,8 +103,8 @@
     "from": "Тюмень",
     "to": "Салехард",
     "scheduledTime": "12:00",
-    "estimatedTime": "11:40",
-    "status": "Ожидается",
+    "estimatedTime": "11:43",
+    "status": "Рейс прибыл",
     "type": "departure"
   },
   {
@@ -112,8 +112,8 @@
     "from": "Омск",
     "to": "Салехард",
     "scheduledTime": "15:40",
-    "estimatedTime": "15:24",
-    "status": "Ожидается",
+    "estimatedTime": "15:31",
+    "status": "Рейс прибыл",
     "type": "departure"
   },
   {
@@ -121,8 +121,8 @@
     "from": "Тюмень",
     "to": "Салехард",
     "scheduledTime": "16:00",
-    "estimatedTime": "16:00",
-    "status": "По расписанию",
+    "estimatedTime": "15:36",
+    "status": "Рейс прибыл",
     "type": "departure"
   },
   {
@@ -162,12 +162,12 @@
     "type": "arrival"
   },
   {
-    "number": "ЛА 437",
+    "number": "YC 437",
     "from": "Салехард",
     "to": "Уфа",
     "scheduledTime": "12:25",
-    "estimatedTime": "12:25",
-    "status": "Регистрация",
+    "estimatedTime": "13:08",
+    "status": "Вылетел",
     "type": "arrival"
   },
   {
@@ -175,8 +175,8 @@
     "from": "Салехард",
     "to": "Тюмень",
     "scheduledTime": "13:00",
-    "estimatedTime": "13:00",
-    "status": "По расписанию",
+    "estimatedTime": "13:03",
+    "status": "Вылетел",
     "type": "arrival"
   },
   {
@@ -185,7 +185,7 @@
     "to": "Тюмень",
     "scheduledTime": "17:20",
     "estimatedTime": "17:20",
-    "status": "По расписанию",
+    "status": "Вылетел",
     "type": "arrival"
   },
   {
@@ -220,8 +220,8 @@
     "from": "Уфа",
     "to": "Салехард",
     "scheduledTime": "11:25",
-    "estimatedTime": "11:39",
-    "status": "Задерживается",
+    "estimatedTime": "11:49",
+    "status": "Рейс прибыл",
     "type": "arrival"
   },
   {
@@ -229,8 +229,8 @@
     "from": "Тюмень",
     "to": "Салехард",
     "scheduledTime": "12:00",
-    "estimatedTime": "11:40",
-    "status": "Ожидается",
+    "estimatedTime": "11:43",
+    "status": "Рейс прибыл",
     "type": "arrival"
   },
   {
@@ -238,8 +238,8 @@
     "from": "Омск",
     "to": "Салехард",
     "scheduledTime": "15:40",
-    "estimatedTime": "15:24",
-    "status": "Ожидается",
+    "estimatedTime": "15:31",
+    "status": "Рейс прибыл",
     "type": "arrival"
   },
   {
@@ -247,8 +247,8 @@
     "from": "Тюмень",
     "to": "Салехард",
     "scheduledTime": "16:00",
-    "estimatedTime": "16:00",
-    "status": "По расписанию",
+    "estimatedTime": "15:36",
+    "status": "Рейс прибыл",
     "type": "arrival"
   }
 ]
