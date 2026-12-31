@@ -1,254 +1,38 @@
 [
   {
-    "number": "S7 7080",
+    "number": "ЯЛ 28",
     "from": "Салехард",
-    "to": "Новосибирск",
-    "scheduledTime": "08:30",
-    "estimatedTime": "08:43",
-    "status": "Вылетел",
+    "to": "Сеяха",
+    "scheduledTime": "09:00",
+    "estimatedTime": "09:00",
+    "status": "Задерживается",
     "type": "departure"
   },
   {
-    "number": "ЛА 31",
-    "from": "Салехард",
-    "to": "Москва / Домодедово",
-    "scheduledTime": "09:15",
-    "estimatedTime": "09:17",
-    "status": "Вылетел",
-    "type": "departure"
-  },
-  {
-    "number": "ЛА 417",
-    "from": "Салехард",
-    "to": "Омск",
-    "scheduledTime": "10:00",
-    "estimatedTime": "10:11",
-    "status": "Вылетел",
-    "type": "departure"
-  },
-  {
-    "number": "ЛА 909",
-    "from": "Салехард",
-    "to": "Тюмень",
-    "scheduledTime": "10:40",
-    "estimatedTime": "10:40",
-    "status": "Вылетел",
-    "type": "departure"
-  },
-  {
-    "number": "YC 437",
-    "from": "Салехард",
-    "to": "Уфа",
-    "scheduledTime": "12:25",
-    "estimatedTime": "13:08",
-    "status": "Вылетел",
-    "type": "departure"
-  },
-  {
-    "number": "ЛА 9845",
-    "from": "Салехард",
-    "to": "Тюмень",
-    "scheduledTime": "13:00",
-    "estimatedTime": "13:03",
-    "status": "Вылетел",
-    "type": "departure"
-  },
-  {
-    "number": "ЛА 45",
-    "from": "Салехард",
-    "to": "Тюмень",
-    "scheduledTime": "17:20",
-    "estimatedTime": "17:20",
-    "status": "Вылетел",
-    "type": "departure"
-  },
-  {
-    "number": "S7 7079",
-    "from": "Новосибирск",
+    "number": "ЯЛ 29",
+    "from": "Сеяха",
     "to": "Салехард",
-    "scheduledTime": "07:50",
-    "estimatedTime": "07:43",
-    "status": "Рейс прибыл",
+    "scheduledTime": "15:10",
+    "estimatedTime": "15:10",
+    "status": "Задерживается",
     "type": "departure"
   },
   {
-    "number": "ЛА 32",
-    "from": "Москва / Домодедово",
-    "to": "Салехард",
-    "scheduledTime": "08:00",
-    "estimatedTime": "08:01",
-    "status": "Рейс прибыл",
-    "type": "departure"
-  },
-  {
-    "number": "ЛА 10",
-    "from": "Тюмень",
-    "to": "Салехард",
-    "scheduledTime": "08:40",
-    "estimatedTime": "08:29",
-    "status": "Рейс прибыл",
-    "type": "departure"
-  },
-  {
-    "number": "ЛА 438",
-    "from": "Уфа",
-    "to": "Салехард",
-    "scheduledTime": "11:25",
-    "estimatedTime": "11:49",
-    "status": "Рейс прибыл",
-    "type": "departure"
-  },
-  {
-    "number": "ЛА 9846",
-    "from": "Тюмень",
-    "to": "Салехард",
-    "scheduledTime": "12:00",
-    "estimatedTime": "11:43",
-    "status": "Рейс прибыл",
-    "type": "departure"
-  },
-  {
-    "number": "ЛА 418",
-    "from": "Омск",
-    "to": "Салехард",
-    "scheduledTime": "15:40",
-    "estimatedTime": "15:31",
-    "status": "Рейс прибыл",
-    "type": "departure"
-  },
-  {
-    "number": "ЛА 956",
-    "from": "Тюмень",
-    "to": "Салехард",
-    "scheduledTime": "16:00",
-    "estimatedTime": "15:36",
-    "status": "Рейс прибыл",
-    "type": "departure"
-  },
-  {
-    "number": "S7 7080",
+    "number": "ЯЛ 28",
     "from": "Салехард",
-    "to": "Новосибирск",
-    "scheduledTime": "08:30",
-    "estimatedTime": "08:43",
-    "status": "Вылетел",
+    "to": "Сеяха",
+    "scheduledTime": "09:00",
+    "estimatedTime": "09:00",
+    "status": "Задерживается",
     "type": "arrival"
   },
   {
-    "number": "ЛА 31",
-    "from": "Салехард",
-    "to": "Москва / Домодедово",
-    "scheduledTime": "09:15",
-    "estimatedTime": "09:17",
-    "status": "Вылетел",
-    "type": "arrival"
-  },
-  {
-    "number": "ЛА 417",
-    "from": "Салехард",
-    "to": "Омск",
-    "scheduledTime": "10:00",
-    "estimatedTime": "10:11",
-    "status": "Вылетел",
-    "type": "arrival"
-  },
-  {
-    "number": "ЛА 909",
-    "from": "Салехард",
-    "to": "Тюмень",
-    "scheduledTime": "10:40",
-    "estimatedTime": "10:40",
-    "status": "Вылетел",
-    "type": "arrival"
-  },
-  {
-    "number": "YC 437",
-    "from": "Салехард",
-    "to": "Уфа",
-    "scheduledTime": "12:25",
-    "estimatedTime": "13:08",
-    "status": "Вылетел",
-    "type": "arrival"
-  },
-  {
-    "number": "ЛА 9845",
-    "from": "Салехард",
-    "to": "Тюмень",
-    "scheduledTime": "13:00",
-    "estimatedTime": "13:03",
-    "status": "Вылетел",
-    "type": "arrival"
-  },
-  {
-    "number": "ЛА 45",
-    "from": "Салехард",
-    "to": "Тюмень",
-    "scheduledTime": "17:20",
-    "estimatedTime": "17:20",
-    "status": "Вылетел",
-    "type": "arrival"
-  },
-  {
-    "number": "S7 7079",
-    "from": "Новосибирск",
+    "number": "ЯЛ 29",
+    "from": "Сеяха",
     "to": "Салехард",
-    "scheduledTime": "07:50",
-    "estimatedTime": "07:43",
-    "status": "Рейс прибыл",
-    "type": "arrival"
-  },
-  {
-    "number": "ЛА 32",
-    "from": "Москва / Домодедово",
-    "to": "Салехард",
-    "scheduledTime": "08:00",
-    "estimatedTime": "08:01",
-    "status": "Рейс прибыл",
-    "type": "arrival"
-  },
-  {
-    "number": "ЛА 10",
-    "from": "Тюмень",
-    "to": "Салехард",
-    "scheduledTime": "08:40",
-    "estimatedTime": "08:29",
-    "status": "Рейс прибыл",
-    "type": "arrival"
-  },
-  {
-    "number": "ЛА 438",
-    "from": "Уфа",
-    "to": "Салехард",
-    "scheduledTime": "11:25",
-    "estimatedTime": "11:49",
-    "status": "Рейс прибыл",
-    "type": "arrival"
-  },
-  {
-    "number": "ЛА 9846",
-    "from": "Тюмень",
-    "to": "Салехард",
-    "scheduledTime": "12:00",
-    "estimatedTime": "11:43",
-    "status": "Рейс прибыл",
-    "type": "arrival"
-  },
-  {
-    "number": "ЛА 418",
-    "from": "Омск",
-    "to": "Салехард",
-    "scheduledTime": "15:40",
-    "estimatedTime": "15:31",
-    "status": "Рейс прибыл",
-    "type": "arrival"
-  },
-  {
-    "number": "ЛА 956",
-    "from": "Тюмень",
-    "to": "Салехард",
-    "scheduledTime": "16:00",
-    "estimatedTime": "15:36",
-    "status": "Рейс прибыл",
+    "scheduledTime": "15:10",
+    "estimatedTime": "15:10",
+    "status": "Задерживается",
     "type": "arrival"
   }
 ]
