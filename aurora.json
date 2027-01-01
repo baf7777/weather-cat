@@ -1,19 +1,19 @@
 {
   "kp": 3,
   "level": "Unsettled",
-  "time": "2026-12-31T23:14:00",
-  "updatedAt": "2026-12-31T23:17:11.067Z",
+  "time": "2027-01-01T05:54:00",
+  "updatedAt": "2027-01-01T05:58:25.551Z",
   "location": {
     "name": "Yar-Sale",
     "lat": 66.860618,
     "lon": 70.844018
   },
   "local": {
-    "probability": 17,
+    "probability": 0,
     "source": "NOAA Ovation",
     "status": "ok",
-    "observationTime": "2026-12-31T23:12:00Z",
-    "forecastTime": "2026-12-31T23:52:00Z",
+    "observationTime": "2027-01-01T05:52:00Z",
+    "forecastTime": "2027-01-01T06:38:00Z",
     "nearestPoint": {
       "lat": 67,
       "lon": 71,
