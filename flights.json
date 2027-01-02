@@ -14,7 +14,7 @@
     "to": "Москва / Шереметьево",
     "scheduledTime": "09:50",
     "estimatedTime": "09:50",
-    "status": "По расписанию",
+    "status": "Регистрация",
     "type": "departure"
   },
   {
@@ -58,8 +58,8 @@
     "from": "Тюмень",
     "to": "Салехард",
     "scheduledTime": "08:40",
-    "estimatedTime": "08:40",
-    "status": "По расписанию",
+    "estimatedTime": "08:30",
+    "status": "Ожидается",
     "type": "departure"
   },
   {
@@ -67,8 +67,8 @@
     "from": "Минеральные Воды",
     "to": "Салехард",
     "scheduledTime": "14:30",
-    "estimatedTime": "14:30",
-    "status": "По расписанию",
+    "estimatedTime": "14:20",
+    "status": "Ожидается",
     "type": "departure"
   },
   {
@@ -76,8 +76,8 @@
     "from": "Москва / Шереметьево",
     "to": "Салехард",
     "scheduledTime": "16:30",
-    "estimatedTime": "16:30",
-    "status": "По расписанию",
+    "estimatedTime": "16:15",
+    "status": "Ожидается",
     "type": "departure"
   },
   {
@@ -85,8 +85,8 @@
     "from": "Казань",
     "to": "Салехард",
     "scheduledTime": "16:50",
-    "estimatedTime": "16:50",
-    "status": "По расписанию",
+    "estimatedTime": "16:37",
+    "status": "Ожидается",
     "type": "departure"
   },
   {
@@ -104,7 +104,7 @@
     "to": "Москва / Шереметьево",
     "scheduledTime": "09:50",
     "estimatedTime": "09:50",
-    "status": "По расписанию",
+    "status": "Регистрация",
     "type": "arrival"
   },
   {
@@ -148,8 +148,8 @@
     "from": "Тюмень",
     "to": "Салехард",
     "scheduledTime": "08:40",
-    "estimatedTime": "08:40",
-    "status": "По расписанию",
+    "estimatedTime": "08:30",
+    "status": "Ожидается",
     "type": "arrival"
   },
   {
@@ -157,8 +157,8 @@
     "from": "Минеральные Воды",
     "to": "Салехард",
     "scheduledTime": "14:30",
-    "estimatedTime": "14:30",
-    "status": "По расписанию",
+    "estimatedTime": "14:20",
+    "status": "Ожидается",
     "type": "arrival"
   },
   {
@@ -166,8 +166,8 @@
     "from": "Москва / Шереметьево",
     "to": "Салехард",
     "scheduledTime": "16:30",
-    "estimatedTime": "16:30",
-    "status": "По расписанию",
+    "estimatedTime": "16:15",
+    "status": "Ожидается",
     "type": "arrival"
   },
   {
@@ -175,8 +175,8 @@
     "from": "Казань",
     "to": "Салехард",
     "scheduledTime": "16:50",
-    "estimatedTime": "16:50",
-    "status": "По расписанию",
+    "estimatedTime": "16:37",
+    "status": "Ожидается",
     "type": "arrival"
   }
 ]
